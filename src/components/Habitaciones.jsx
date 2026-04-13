@@ -5,7 +5,7 @@ const habitaciones = [
     nombre: "Sencilla",
     imagen: "../../public/img/sencilla.jpeg",
     detalles: ["Cama semidoble, baño privado, televisor", "Internet gratuito"],
-    link: "habitaciones/sencilla.php",
+    link: "../../habitaciones/sencilla.php",
   },
   {
     nombre: "Con bañera",
@@ -14,7 +14,7 @@ const habitaciones = [
       "Cama semidoble, baño privado, bañera, televisor",
       "Internet gratuito",
     ],
-    link: "habitaciones/bañera.php",
+    link: "../../habitaciones/bañera.php",
   },
   {
     nombre: "Con jacuzzi",
@@ -23,7 +23,7 @@ const habitaciones = [
       "Cama semidoble, baño privado, jacuzzi, televisor",
       "Internet gratuito",
     ],
-    link: "habitaciones/jacuzzi.php",
+    link: "../../habitaciones/jacuzzi.php",
   },
   {
     nombre: "Doble",
@@ -41,7 +41,7 @@ const habitaciones = [
       "Una cama semidoble, un camarote, baño privado, televisor",
       "Internet gratuito",
     ],
-    link: "habitaciones/triple.php",
+    link: "../../habitaciones/triple.php",
   },
   {
     nombre: "Multiple",
@@ -50,7 +50,7 @@ const habitaciones = [
       "Dos camarotes, una cama de un metro, baño privado, televisor",
       "Internet gratuito",
     ],
-    link: "habitaciones/multiple.php",
+    link: "../../habitaciones/multiple.php",
   },
 ];
 
